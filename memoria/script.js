@@ -14,13 +14,15 @@ const MODOS = {
     pares: 5,
     bgGradient: 'linear-gradient(to right, #4ADE80, #86EFAC, #BBF7D0)',
     versoBg: '#14532d',
-    frenteBorder: '#166534'
+    frenteBorder: '#166534',
+    versoBgClaro: '#47D175'
   },
   normal: {
     colunas: 4,
     pares: 8,
     bgGradient: 'linear-gradient(to right, #6996FF, #99DAFF, #9CFFDF)',
     versoBg: '#1e3a8a',
+    versoBgClaro: '#3092FF',
     frenteBorder: '#1e40af'
   },
   dificil: {
@@ -28,6 +30,7 @@ const MODOS = {
     pares: 10,
     bgGradient: 'linear-gradient(to right, #F87171, #FCA5A5, #FECACA)',
     versoBg: '#7f1d1d',
+    versoBgClaro: '#FF5C5C',
     frenteBorder: '#991b1b'
   }
 };
@@ -48,6 +51,7 @@ function aplicarTemaModo(modoKey) {
 
   rootStyle.setProperty('--bg-gradient', config.bgGradient);
   rootStyle.setProperty('--verso-bg', config.versoBg);
+  rootStyle.setProperty('--verso-bg-claro', config.versoBgClaro);
   rootStyle.setProperty('--frente-border', config.frenteBorder);
   rootStyle.setProperty('--colunas', config.colunas);
 
